@@ -13,10 +13,10 @@
       else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) document.documentElement.setAttribute('data-theme', 'light');
     })();
   </script>
-  <title>Audio Capture Engine (ACE) | decibri docs</title>
-  <meta name="description" content="Decibri ACE (Audio Capture Engine) conditions microphone audio before it reaches your code. Keyless, local, off by default. DC removal, denoise, high-pass, automatic gain control, and limiter, with per-binding options for Python, Node.js, and Rust.">
+  <title>Audio Conditioning Engine (ACE) | decibri docs</title>
+  <meta name="description" content="Decibri ACE (Audio Conditioning Engine) conditions microphone audio before it reaches your code. Keyless, local, off by default. DC removal, denoise, high-pass, automatic gain control, and limiter, with per-binding options for Python, Node.js, and Rust.">
   <meta name="robots" content="index, follow">
-  <meta property="og:title" content="Audio Capture Engine (ACE) | decibri docs">
+  <meta property="og:title" content="Audio Conditioning Engine (ACE) | decibri docs">
   <meta property="og:description" content="Decibri ACE conditions microphone audio before it reaches your code. Keyless, local, off by default. DC removal, denoise, high-pass, AGC, and limiter.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://decibri.com/docs/audio/ace">
@@ -24,7 +24,7 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Audio Capture Engine (ACE) | decibri docs">
+  <meta name="twitter:title" content="Audio Conditioning Engine (ACE) | decibri docs">
   <meta name="twitter:description" content="Decibri ACE conditions microphone audio before it reaches your code. Keyless, local, off by default. DC removal, denoise, high-pass, AGC, and limiter.">
   <meta name="twitter:image" content="https://decibri.com/decibri-social-og.png">
   <link rel="canonical" href="https://decibri.com/docs/audio/ace">
@@ -61,11 +61,11 @@
         <span class="sep">/</span>
         <a href="/docs/audio">Audio Processing</a>
         <span class="sep">/</span>
-        <span class="current">Audio Capture Engine (ACE)</span>
+        <span class="current">Audio Conditioning Engine (ACE)</span>
       </div>
 
-      <h1>Audio Capture Engine (ACE)</h1>
-      <p class="lead">The Audio Capture Engine (ACE) is decibri's opt-in audio front-end: it conditions microphone audio before it reaches your code. Every stage is off by default, so a plain <code>Microphone(...)</code> is byte-identical to capture without ACE, and you turn on only the stages you want.</p>
+      <h1>Audio Conditioning Engine (ACE)</h1>
+      <p class="lead">The Audio Conditioning Engine (ACE) is decibri's opt-in audio front-end: it conditions microphone audio before it reaches your code. Every stage is off by default, so a plain <code>Microphone(...)</code> is byte-identical to capture without ACE, and you turn on only the stages you want.</p>
 
       <p>What makes ACE useful is not the individual filters; it is the package they come in. The chain is keyless and local: no API key, no account, no network call. It runs on-device, and the bundled denoise model ships inside the decibri package. The same conditioning options, with the same names and ranges, are available from Python, Node.js, and Rust.</p>
 

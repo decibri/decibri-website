@@ -1,6 +1,6 @@
 # Decibri Website
 
-The source for [decibri.com](https://decibri.com): documentation, API references, and integration guides for [Decibri](https://github.com/decibri/decibri), the unified audio layer for AI agents and Voice AI applications. Decibri provides cross-platform audio capture, playback, and processing for Node.js, Python, Rust, and the browser. It also includes audio enhancement and conditioning through the Decibri Audio Capture Engine (ACE).
+The source for [decibri.com](https://decibri.com): documentation, API references, and integration guides for [Decibri](https://github.com/decibri/decibri), the unified audio layer for AI agents and Voice AI applications. Decibri provides cross-platform audio capture, playback, and processing for Node.js, Python, Rust, and the browser. It also includes audio enhancement and conditioning through the Decibri Audio Conditioning Engine (ACE).
 
 ## What's here
 
