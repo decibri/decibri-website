@@ -264,31 +264,31 @@ asyncio.run(main())</code></pre>
               <td><code>dc_removal</code></td>
               <td><code>bool</code></td>
               <td><code>False</code></td>
-              <td>Remove a constant DC offset from the captured audio. See <a href="/docs/audio/ace#dc-removal">Audio Capture Engine</a>.</td>
+              <td>Remove a constant DC offset from the captured audio. See <a href="/docs/audio/ace#dc-removal">Audio Conditioning Engine</a>.</td>
             </tr>
             <tr>
               <td><code>denoise</code></td>
               <td><code>"fastenhancer-t" | None</code></td>
               <td><code>None</code></td>
-              <td>Neural speech enhancement using the bundled model. An unknown value raises <code>ValueError</code>. See <a href="/docs/audio/ace#denoise">Audio Capture Engine</a>.</td>
+              <td>Neural speech enhancement using the bundled model. An unknown value raises <code>ValueError</code>. See <a href="/docs/audio/ace#denoise">Audio Conditioning Engine</a>.</td>
             </tr>
             <tr>
               <td><code>highpass</code></td>
               <td><code>80 | 100 | None</code></td>
               <td><code>None</code></td>
-              <td>Butterworth high-pass cutoff in Hz. Any other value raises <code>ValueError</code>. See <a href="/docs/audio/ace#highpass">Audio Capture Engine</a>.</td>
+              <td>Butterworth high-pass cutoff in Hz. Any other value raises <code>ValueError</code>. See <a href="/docs/audio/ace#highpass">Audio Conditioning Engine</a>.</td>
             </tr>
             <tr>
               <td><code>agc</code></td>
               <td><code>int | None</code></td>
               <td><code>None</code></td>
-              <td>Automatic gain control target in dBFS, -40 to -3. Out of range raises <code>AgcTargetOutOfRange</code> with the message <code>agc must be in [-40, -3]; got -41</code>. See <a href="/docs/audio/ace#agc">Audio Capture Engine</a>.</td>
+              <td>Automatic gain control target in dBFS, -40 to -3. Out of range raises <code>AgcTargetOutOfRange</code> with the message <code>agc must be in [-40, -3]; got -41</code>. See <a href="/docs/audio/ace#agc">Audio Conditioning Engine</a>.</td>
             </tr>
             <tr>
               <td><code>limiter</code></td>
               <td><code>float | None</code></td>
               <td><code>None</code></td>
-              <td>Peak limiter ceiling in dBFS, -3.0 to 0.0. Out of range raises <code>LimiterCeilingOutOfRange</code> with the message <code>limiter must be in [-3.0, 0.0]; got -3.1</code>. See <a href="/docs/audio/ace#limiter">Audio Capture Engine</a>.</td>
+              <td>Peak limiter ceiling in dBFS, -3.0 to 0.0. Out of range raises <code>LimiterCeilingOutOfRange</code> with the message <code>limiter must be in [-3.0, 0.0]; got -3.1</code>. See <a href="/docs/audio/ace#limiter">Audio Conditioning Engine</a>.</td>
             </tr>
             <tr>
               <td><code>aec</code></td>
@@ -300,7 +300,7 @@ asyncio.run(main())</code></pre>
         </table>
       </div>
 
-      <p>The five conditioning options (<code>dc_removal</code>, <code>denoise</code>, <code>highpass</code>, <code>agc</code>, <code>limiter</code>) are off by default and run as a fixed chain before each chunk is delivered. They are documented in full on the <a href="/docs/audio/ace">Audio Capture Engine</a> page. Above one delivered channel, DC removal, denoise and the high-pass run on each channel with its own state, while AGC and the limiter are linked: one detector measures across all the channels and one gain is applied to all of them, which keeps the balance between the channels.</p>
+      <p>The five conditioning options (<code>dc_removal</code>, <code>denoise</code>, <code>highpass</code>, <code>agc</code>, <code>limiter</code>) are off by default and run as a fixed chain before each chunk is delivered. They are documented in full on the <a href="/docs/audio/ace">Audio Conditioning Engine</a> page. Above one delivered channel, DC removal, denoise and the high-pass run on each channel with its own state, while AGC and the limiter are linked: one detector measures across all the channels and one gain is applied to all of them, which keeps the balance between the channels.</p>
       <p>Echo cancellation is a separate opt-in capture parameter, <code>aec</code>, documented in <a href="#aec">Acoustic Echo Cancellation (AEC)</a> below. It is the one capture option that also needs a second audio stream from you at run time.</p>
 
       <h3 id="channels">Channels</h3>
@@ -675,37 +675,37 @@ with decibri.Speaker(sample_rate=16000, channels=1) as spk:
               <td><code>dc_removal</code></td>
               <td><code>bool</code></td>
               <td><code>False</code></td>
-              <td>Remove a constant DC offset. See <a href="/docs/audio/ace#dc-removal">Audio Capture Engine</a>.</td>
+              <td>Remove a constant DC offset. See <a href="/docs/audio/ace#dc-removal">Audio Conditioning Engine</a>.</td>
             </tr>
             <tr>
               <td><code>denoise</code></td>
               <td><code>"fastenhancer-t" | None</code></td>
               <td><code>None</code></td>
-              <td>Neural speech enhancement using the bundled model. An unknown value raises <code>ValueError</code>. See <a href="/docs/audio/ace#denoise">Audio Capture Engine</a>.</td>
+              <td>Neural speech enhancement using the bundled model. An unknown value raises <code>ValueError</code>. See <a href="/docs/audio/ace#denoise">Audio Conditioning Engine</a>.</td>
             </tr>
             <tr>
               <td><code>highpass</code></td>
               <td><code>80 | 100 | None</code></td>
               <td><code>None</code></td>
-              <td>Butterworth high-pass cutoff in Hz. Any other value raises <code>ValueError</code>. See <a href="/docs/audio/ace#highpass">Audio Capture Engine</a>.</td>
+              <td>Butterworth high-pass cutoff in Hz. Any other value raises <code>ValueError</code>. See <a href="/docs/audio/ace#highpass">Audio Conditioning Engine</a>.</td>
             </tr>
             <tr>
               <td><code>agc</code></td>
               <td><code>int | None</code></td>
               <td><code>None</code></td>
-              <td>Automatic gain control target in dBFS, -40 to -3. Out of range raises <code>AgcTargetOutOfRange</code>. See <a href="/docs/audio/ace#agc">Audio Capture Engine</a>.</td>
+              <td>Automatic gain control target in dBFS, -40 to -3. Out of range raises <code>AgcTargetOutOfRange</code>. See <a href="/docs/audio/ace#agc">Audio Conditioning Engine</a>.</td>
             </tr>
             <tr>
               <td><code>limiter</code></td>
               <td><code>float | None</code></td>
               <td><code>None</code></td>
-              <td>Peak limiter ceiling in dBFS, -3.0 to 0.0. Out of range raises <code>LimiterCeilingOutOfRange</code>. See <a href="/docs/audio/ace#limiter">Audio Capture Engine</a>.</td>
+              <td>Peak limiter ceiling in dBFS, -3.0 to 0.0. Out of range raises <code>LimiterCeilingOutOfRange</code>. See <a href="/docs/audio/ace#limiter">Audio Conditioning Engine</a>.</td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <p>The five conditioning options behave exactly as they do on <code>Microphone</code>, in the same fixed chain, and are documented in full on the <a href="/docs/audio/ace">Audio Capture Engine</a> page.</p>
+      <p>The five conditioning options behave exactly as they do on <code>Microphone</code>, in the same fixed chain, and are documented in full on the <a href="/docs/audio/ace">Audio Conditioning Engine</a> page.</p>
       <p><code>channels</code>, <code>channel_map</code> and <code>Vad(source=...)</code> follow the <code>Microphone</code> rules in <a href="#channels">Channels</a>, with the source's own channel count standing where the device's stands: the file's header for a path, or <code>input_channels</code> for <code>File.buffer</code>. That count is known as soon as the source is opened, so every channel refusal is raised by the constructor, with its own class.</p>
 
       <h3>Context manager usage</h3>

@@ -214,7 +214,7 @@ file.on('data', (chunk) => handle(chunk));</code></pre>
       </div>
 
       <h2 id="conditioning">The conditioning chain</h2>
-      <p>A <code>File</code> takes the same five conditioning options as a <code>Microphone</code>, with the same names, the same ranges, and the same fixed order: <code>DC removal &rarr; denoise &rarr; high-pass &rarr; AGC &rarr; limiter</code>. Every stage is off by default. The <a href="/docs/audio/ace">Audio Capture Engine</a> page documents what each stage does and how to choose its value; everything there applies to a <code>File</code> unchanged.</p>
+      <p>A <code>File</code> takes the same five conditioning options as a <code>Microphone</code>, with the same names, the same ranges, and the same fixed order: <code>DC removal &rarr; denoise &rarr; high-pass &rarr; AGC &rarr; limiter</code>. Every stage is off by default. The <a href="/docs/audio/ace">Audio Conditioning Engine</a> page documents what each stage does and how to choose its value; everything there applies to a <code>File</code> unchanged.</p>
       <div class="code-tabs code-tabs-flat" data-tab-group="code">
         <div class="code-tab-bar">
           <div role="tablist" aria-label="Language" style="display: contents">
@@ -490,7 +490,7 @@ file.close();</code></pre>
         <h2>Related</h2>
         <ul>
           <li><a href="/docs/audio">Audio Processing</a>: the built-in audio processing overview</li>
-          <li><a href="/docs/audio/ace">Audio Capture Engine (ACE)</a>: the conditioning chain a File shares with the microphone</li>
+          <li><a href="/docs/audio/ace">Audio Conditioning Engine (ACE)</a>: the conditioning chain a File shares with the microphone</li>
           <li><a href="/docs/apis/python">Python API</a>: the full constructor surface</li>
           <li><a href="/docs/apis/node">Node.js API</a>: the JavaScript / TypeScript surface</li>
           <li><a href="/docs/integrations/vad">Voice activity detection</a>: the detector behind the scores and segments</li>

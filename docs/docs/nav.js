@@ -94,7 +94,7 @@
     + group('/docs/integrations/kws', 'Keyword spotting (KWS)',       kwsChildren, 'sidebar-subsection-title-link', subsectionStyle);
 
   var audioChildren =
-      link('/docs/audio/ace', 'Audio Capture Engine (ACE)')
+      link('/docs/audio/ace', 'Audio Conditioning Engine (ACE)')
     + link('/docs/audio/aec', 'Acoustic Echo Cancellation (AEC)')
     + link('/docs/audio/afp', 'Audio File Processor (AFP)');
 
@@ -192,7 +192,7 @@
     + mgroup('/docs/integrations/kws', 'Keyword spotting (KWS)',       mKwsChildren, 'mobile-menu-subsection-link');
 
   var mAudioChildren =
-      mlink('/docs/audio/ace', 'Audio Capture Engine (ACE)')
+      mlink('/docs/audio/ace', 'Audio Conditioning Engine (ACE)')
     + mlink('/docs/audio/aec', 'Acoustic Echo Cancellation (AEC)')
     + mlink('/docs/audio/afp', 'Audio File Processor (AFP)');
 
